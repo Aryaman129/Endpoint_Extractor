@@ -1,0 +1,14 @@
+streamlit
+aiohttp
+python-dotenv
+pandas
+mitmproxy
+playwright
+beautifulsoup4
+lxml
+tqdm
+colorama
+rich
+pydantic
+httpx
+websockets
